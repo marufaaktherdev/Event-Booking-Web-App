@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EventEase - Event Booking Web App</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- ================= Navbar Section ================= -->
+  <header class="bg-white shadow-md fixed w-full top-0 z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold text-indigo-600">EventEase</h1>
+      <nav class="space-x-5">
+        <a href="#home" class="hover:text-indigo-600">Home</a>
+        <a href="#services" class="hover:text-indigo-600">Services</a>
+        <a href="#booking" class="hover:text-indigo-600">Booking</a>
+        <a href="#reviews" class="hover:text-indigo-600">Reviews</a>
+        <a href="#contact" class="hover:text-indigo-600">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= Hero / Banner Section ================= -->
+ <section id="home" class="min-h-screen flex items-center justify-center bg-cover bg-center" 
+    style="background-image: url('images/banner.jpg');">
+    <div class="bg-black bg-opacity-50 p-10 text-center text-white rounded-xl">
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">Make Your Event Unforgettable</h2>
+      <p class="mb-6">Book your dream event with EventEase – your one-stop event booking platform</p>
+      <a href="#booking" class="bg-indigo-600 hover:bg-indigo-700 px-6 py-3 rounded-lg font-semibold">Book Now</a>
+    </div>
+  </section>
+
+  <!-- ================= Services Section ================= -->
+  <section id="services" class="py-20 bg-gray-100">
+    <div class="max-w-6xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-10">Our Event Services</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Wedding Planning Card -->
+        <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+          <img src="images/Wedding pic.jpg" class="rounded-xl mb-4" />
+          <h3 class="text-xl font-semibold mb-2">Wedding Planning</h3>
+          <p>Make your big day perfect with our wedding planning team.</p>
+        </div>
+        <!-- Corporate Events Card -->
+        <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+          <img src="images/Corporate Events picture.jpg" class="rounded-xl mb-4" />
+          <h3 class="text-xl font-semibold mb-2">Corporate Events</h3>
+          <p>Professional event setup for your business and corporate needs.</p>
+        </div>
+        <!-- Birthday Parties Card -->
+        <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+          <img src="images/Birthday picture.jpg" class="rounded-xl mb-4" />
+          <h3 class="text-xl font-semibold mb-2">Birthday Parties</h3>
+          <p>Fun-filled birthday parties for kids and adults with creative themes!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Booking Form Section ================= -->
+  <section id="booking" class="py-20">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-8">Book Your Event</h2>
+      <form id="bookingForm" class="bg-white p-8 rounded-2xl shadow-lg space-y-5">
+        <input type="text" id="name" placeholder="Full Name" class="w-full border p-3 rounded-lg" required>
+        <input type="email" id="email" placeholder="Email Address" class="w-full border p-3 rounded-lg" required>
+        <select id="eventType" class="w-full border p-3 rounded-lg" required>
+          <option value="">Select Event Type</option>
+          <option>Wedding</option>
+          <option>Birthday</option>
+          <option>Corporate</option>
+          <option>Other</option>
+        </select>
+        <input type="date" id="date" class="w-full border p-3 rounded-lg" required>
+        <textarea id="message" placeholder="Additional Details" class="w-full border p-3 rounded-lg"></textarea>
+        <button type="submit" class="bg-indigo-600 text-white px-6 py-3 rounded-lg hover:bg-indigo-700 font-semibold">Submit Booking</button>
+      </form>
+      <p id="successMsg" class="text-green-600 font-semibold mt-4 hidden">✅ Booking request sent successfully!</p>
+    </div>
+  </section>
+
+  <!-- ================= Reviews / Testimonials Section ================= -->
+  <section id="reviews" class="bg-gray-100 py-20">
+    <div class="max-w-6xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-10">What Our Clients Say</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white p-6 rounded-2xl shadow">
+          <p>"Our wedding was magical thanks to EventEase! Everything was perfect."</p>
+          <h4 class="mt-4 font-semibold text-indigo-600">— Ayesha & Rahim</h4>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow">
+          <p>"They organized our company event flawlessly. Highly recommend!"</p>
+          <h4 class="mt-4 font-semibold text-indigo-600">— Orion Ltd.</h4>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow">
+          <p>"Amazing birthday setup for my son! Will book again."</p>
+          <h4 class="mt-4 font-semibold text-indigo-600">— Mrs. Karim</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Contact Section ================= -->
+  <section id="contact" class="py-20">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-8">Contact Us</h2>
+      <p class="mb-6">Have any questions? Send us a message below.</p>
+      <form class="bg-white p-8 rounded-2xl shadow-lg space-y-5">
+        <input type="text" placeholder="Your Name" class="w-full border p-3 rounded-lg" required>
+        <input type="email" placeholder="Your Email" class="w-full border p-3 rounded-lg" required>
+        <textarea placeholder="Message" class="w-full border p-3 rounded-lg" required></textarea>
+        <button class="bg-indigo-600 text-white px-6 py-3 rounded-lg hover:bg-indigo-700 font-semibold">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ================= JavaScript for Booking Form ================= -->
+  <script>
+    const form = document.getElementById('bookingForm');
+    const successMsg = document.getElementById('successMsg');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      successMsg.classList.remove('hidden');
+      form.reset();
+      setTimeout(() => {
+        successMsg.classList.add('hidden');
+      }, 4000);
+    });
+  </script>
+
+  <!-- ================= Footer Section ================= -->
+  <footer class="bg-indigo-600 text-white text-center p-5">
+    © 2025 EventEase | All Rights Reserved
+  </footer>
+
+</body>
+</html>
